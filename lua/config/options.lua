@@ -23,3 +23,6 @@ vim.opt.listchars = {
 -- Vim does this by default on standard text files, but we ensure it's enforced.
 vim.opt.fixendofline = true
 vim.opt.endofline = true
+
+-- Tuned of autoformating
+vim.g.autoformat = false
