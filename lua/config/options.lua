@@ -24,5 +24,11 @@ vim.opt.listchars = {
 vim.opt.fixendofline = true
 vim.opt.endofline = true
 
+<<<<<<< HEAD
 -- Tuned of autoformating
 vim.g.autoformat = false
+=======
+--Global var for 42header
+vim.g.user = "yartym"
+vim.g.mail = "yartym@student.42london.com"
+>>>>>>> 22d5fa3 (42header plugin added)
